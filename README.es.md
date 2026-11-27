@@ -22,17 +22,18 @@ El bloqueo de anuncios viene activado, `Ctrl+P` guarda la página completa que e
 
 ## Características
 
-- **Pantalla de inicio con sitios** — YouTube, Twitch, TikTok, CHZZK, Netflix, TVING, Wavve, Watcha, Coupang Play y más en un solo lugar. Añade o edita la lista como quieras.
+- **Pantalla de inicio con sitios** — YouTube, Netflix, TVING, Wavve, Coupang Play, Disney+, Watcha, Laftel, Prime Video, Apple TV+, CHZZK, TikTok y más en un solo lugar. Añade o edita la lista como quieras.
 - **Pantalla completa → PIP automático** — al poner un vídeo a pantalla completa se convierte en una pequeña ventana siempre visible. Arrástrala donde quieras y cambia su tamaño desde los bordes.
 - **Botón de descarga que solo aparece cuando puede funcionar** — se desliza cuando hay un vídeo listo para guardar. No aparece con anuncios ni con emisiones en directo.
-- **Formato y calidad a tu elección** — Original / MP4 / MP3, 720p / 1080p / Mejor calidad.
-- **Ventana de lista de descargas** — miniaturas y progreso de un vistazo, con una notificación de Windows al terminar.
-- **Amplia compatibilidad de sitios** — incorpora un motor de descarga muy extendido (yt-dlp); en los sitios que no conoce, SecretVideo localiza por sí mismo el archivo en reproducción y lo guarda.
+- **Formato y calidad a tu elección** — Original / MP4 / MP3, 720p / 1080p / Mejor calidad. Los MP3 llevan la miniatura del vídeo como carátula.
+- **Ventana de lista de descargas** — miniaturas y progreso de un vistazo. Se descargan hasta 3 a la vez, con una notificación de Windows al terminar cada una.
+- **Amplia compatibilidad de sitios** — incorpora un motor de descarga muy extendido (yt-dlp), así que puedes guardar vídeos de muchísimos sitios de vídeo, y en otros sitios también puedes guardar el vídeo que se está reproduciendo.
 - **Sesión iniciada** — inicia sesión en un sitio dentro de SecretVideo y podrás ver y guardar también los vídeos solo para miembros.
 - **Bloqueo de anuncios** — uBlock Origin Lite está integrado y se activa o desactiva desde el menú. Se actualiza solo a la última versión.
 - **Captura de página completa** — `Ctrl+P` guarda toda la página, incluido lo que queda por debajo, como PNG.
 - **Grabación de pantalla** — el botón Grabar o `Ctrl+R` graba lo que estás viendo como MP4. Solo se graba el sonido del propio SecretVideo.
 - **Ventana de configuración** — opciones de guardado, calidad, PIP, aceleración por hardware, extensiones y atajos en una sola ventana. Los atajos se pueden cambiar por la tecla que quieras.
+- **Aspecto oscuro** — el propio programa usa un tema oscuro, y los sitios web que admiten tema oscuro también se muestran oscuros.
 - **Recuerda tus ventanas** — posición/tamaño/estado maximizado de la ventana principal, posición y tamaño de la ventana PIP, posición de la lista de descargas.
 
 ## Descarga / Instalación
@@ -42,7 +43,7 @@ El bloqueo de anuncios viene activado, `Ctrl+P` guarda la página completa que e
 | Instalador | [Descargar](https://down.kilho.net/secretvideo?lang=es) |
 | Portable (ZIP) | [Descargar](https://down.kilho.net/secretvideo?lang=es&nosetup) |
 
-SecretVideo puede usarse como aplicación portable: descomprime el ZIP donde quieras y ejecuta `SecretVideo.exe`.
+SecretVideo puede usarse como aplicación portable: descomprime el ZIP donde quieras y ejecuta `SecretVideo.exe`. El instalador te deja elegir si crear un acceso directo en el escritorio.
 
 **En el primer inicio** descarga los componentes necesarios para guardar vídeos (motor de descarga, conversor, bloqueador de anuncios). Espera a que termine la ventana de progreso. Esto ocurre una sola vez; después solo vuelve a descargar cuando un componente ha cambiado.
 
@@ -55,25 +56,26 @@ SecretVideo puede usarse como aplicación portable: descomprime el ZIP donde qui
 3. Si el vídeo se puede guardar, aparece un **botón de descarga** (↓) a la derecha de la barra de direcciones. Haz clic y la descarga empieza de inmediato.
 4. La ventana **Lista de descargas** se abre automáticamente y muestra el progreso. Al terminar aparece una notificación de Windows; haz clic en ella para abrir la carpeta de destino.
 
-La carpeta de destino predeterminada es la carpeta **Descargas** de tu PC. Cámbiala en el menú (⋮) → **Configuración de carpeta**, o ábrela con **Abrir carpeta**.
+La carpeta de destino predeterminada es la carpeta **Descargas** de tu PC. Cámbiala en el menú (☰) → **Configuración de carpeta**, o ábrela con **Abrir carpeta**.
 
 ### La ventana
 
 | Control | Función |
 |---|---|
+| ☰ | Menú |
 | ◀ ▶ | Atrás / Adelante |
-| ⟳ / ✕ | Recargar (Detener mientras carga una página) |
-| Barra de direcciones | Escribe una dirección para ir a ella, o palabras para buscar |
-| ● / ■ | Grabar / Detener grabación |
+| Barra de direcciones | Normalmente muestra el título de la página que estás viendo. Al pasar el ratón por encima o hacer clic se ensancha para que escribas una dirección, o palabras para buscar |
+| ⌂ | Volver a la pantalla de inicio con sitios (dentro de la barra de direcciones) |
+| ⟳ / ✕ | Recargar (Detener mientras carga una página; dentro de la barra de direcciones) |
+| ● / ■ | Grabar / Detener grabación (dentro de la barra de direcciones; siempre visible mientras se graba) |
 | ↓ | Botón de descarga — solo aparece cuando hay un vídeo listo para guardar |
-| ⋮ | Menú |
 
-El título de la ventana sigue al título de la página. Si un sitio intenta abrir una ventana nueva, SecretVideo la abre en la ventana actual.
+La barra de direcciones está dentro de la barra de título, en la parte superior, lo que deja más espacio para la página web. Arrastra un hueco libre entre los botones para mover la ventana. Cuando un sitio abre una ventana nueva, SecretVideo la abre en la ventana actual; las ventanas pequeñas, como las de inicio de sesión, se abren aparte.
 
 ### Cómo…
 
 **Guardar un vídeo de YouTube como MP3**
-Menú → **Configuración de formato → MP3** y luego pulsa el botón de descarga en la página del vídeo. Solo se descarga el audio y se convierte a MP3. El ajuste de calidad no afecta al MP3.
+Menú → **Configuración de formato → MP3** y luego pulsa el botón de descarga en la página del vídeo. Solo se descarga el audio y se convierte a MP3, con la miniatura del vídeo como carátula, para que la portada se vea en el Explorador de archivos y en las apps de música del móvil. El ajuste de calidad no afecta al MP3.
 
 **Obtener un archivo que se reproduzca en un televisor u otros dispositivos**
 Elige **Configuración de formato → MP4**. A igual resolución, SecretVideo prefiere el formato H.264, ampliamente compatible, así que es menos probable que el archivo no se abra en un reproductor básico o en un televisor. **Original** guarda lo que ofrece el sitio tal cual (unido en MP4 cuando hace falta).
@@ -81,8 +83,8 @@ Elige **Configuración de formato → MP4**. A igual resolución, SecretVideo pr
 **Ahorrar espacio, o conseguir la mejor calidad**
 En **Calidad de descarga** elige **720p**, **1080p** (predeterminado) o **Mejor calidad**. 720p y 1080p significan «hasta esa resolución»: si no está disponible, se usa la inmediatamente inferior.
 
-**Las descargas fallan o se quedan colgadas**
-Prueba **Velocidad de descarga → Estable**. Descarga las partes de una en una, lo que aguanta bien una conexión poco fiable. Si tu conexión es rápida, **Rápida** (varias partes a la vez) es mucho más veloz. El valor predeterminado es **Normal**.
+**Con Wi-Fi o fuera de casa, cuando la conexión es irregular**
+Elige **Velocidad de descarga → Estable**. Descarga las partes de una en una, así que la descarga avanza con constancia aunque la conexión sea irregular. Si tu conexión es rápida, **Rápida** (varias partes a la vez) es mucho más veloz. El valor predeterminado es **Normal**.
 
 **Vídeos solo para miembros que requieren inicio de sesión**
 Inicia sesión en el sitio dentro de SecretVideo como lo harías normalmente. La sesión se conserva, así que a partir de entonces los vídeos de miembros se reproducen directamente y el botón de descarga aparece siempre que un vídeo se puede guardar.
@@ -112,7 +114,7 @@ Pon un vídeo a **pantalla completa** y SecretVideo se convierte automáticament
 Pulsa `Ctrl+P`. **La página completa** — no solo la parte visible, sino todo lo que queda por debajo — se guarda en la carpeta de destino como `SecretVideo-001.png` y aparece una notificación. Útil para conservar publicaciones, comentarios o pantallas con subtítulos.
 
 **Conservar lo que estás viendo como vídeo**
-Pulsa el botón **Grabar** (●) a la derecha de la barra de direcciones, o `Ctrl+R`. La grabación empieza y el botón cambia a ■. Púlsalo de nuevo para terminar; el vídeo se guarda en la carpeta de destino con un nombre como `SecretVideo-001.mp4` y aparece una notificación.
+Pasa el ratón por la barra de direcciones y pulsa el botón **Grabar** (●) que aparece en su extremo derecho, o `Ctrl+R`. La grabación empieza y el botón cambia a ■. Púlsalo de nuevo para terminar; el vídeo se guarda en la carpeta de destino con un nombre como `SecretVideo-001.mp4` y aparece una notificación.
 - Solo se graba el **sonido que sale de SecretVideo**. La música de otros programas y los sonidos de notificación de Windows quedan fuera.
 - Si mueves la ventana mientras grabas, la grabación la sigue. El tamaño de la grabación es el de la ventana al empezar, así que ajústalo antes.
 - Si cierras el programa durante la grabación, el vídeo grabado hasta ese momento se finaliza y se guarda.
@@ -121,10 +123,11 @@ Pulsa el botón **Grabar** (●) a la derecha de la barra de direcciones, o `Ctr
 El bloqueo de anuncios (uBlock Origin Lite) viene activado. Si un sitio concreto no funciona bien, desactívalo un momento en Menú → **Extensiones** (o **Configuración → Extensiones**). Cuando sale una nueva versión del bloqueador, se sustituye automáticamente la próxima vez que inicias el programa.
 
 **Gestionar los archivos descargados (ventana Lista de descargas)**
-Ábrela en cualquier momento desde Menú → **Lista de descargas**. Cada fila muestra miniatura, título, origen y estado (Inactivo → Análisis → Recepción → Conversión → Hecho), y el fondo de la fila muestra el progreso.
+Ábrela en cualquier momento desde Menú → **Lista de descargas**. Cada fila muestra miniatura, título, origen y estado (Inactivo → Escanear → Recepción → Conv. → Listo), y el fondo de la fila muestra el progreso.
 - **Doble clic**: abrir el archivo descargado
 - **Tecla Supr**: quitar de la lista
-- **Botón derecho**: Ir al origen / Abrir carpeta / Ver registro / Eliminar
+- **Botón derecho**: Ir a la fuente / Abrir carpeta / Ver Registro / Eliminar
+- Si descargas varios vídeos, se descargan hasta 3 a la vez y los demás esperan su turno.
 - Cerrar la ventana o pulsar `ESC` solo la oculta; las descargas continúan.
 - Al pulsar el botón de descarga en un vídeo ya descargado o en descarga, se abre esta ventana y muestra su estado.
 
@@ -149,7 +152,7 @@ SecretVideo es una herramienta para ver y conservar (guardar y grabar), con fine
 
 ## Configuración
 
-Todo se cambia en una sola ventana desde Menú (⋮) → **Configuración** (General, Extensiones, Atajos). Los elementos más usados también se pueden cambiar directamente desde el menú. Los cambios se aplican al instante y se guardan automáticamente.
+Todo se cambia en una sola ventana desde Menú (☰) → **Configuración** (General, Extensiones, Atajos). En **Acerca de** se ven la versión y los avisos de código abierto. Los elementos más usados también se pueden cambiar directamente desde el menú. Los cambios se aplican al instante y se guardan automáticamente.
 
 | Elemento | Qué ajusta | Predeterminado |
 |---|---|---|

@@ -22,17 +22,18 @@ Ad blocking is on by default, `Ctrl+P` saves the whole page you are looking at a
 
 ## Features
 
-- **Site home screen** — YouTube, Twitch, TikTok, CHZZK, Netflix, TVING, Wavve, Watcha, Coupang Play and more in one place. Add or edit the list as you like.
+- **Site home screen** — YouTube, Netflix, TVING, Wavve, Coupang Play, Disney+, Watcha, Laftel, Prime Video, Apple TV+, CHZZK, TikTok and more in one place. Add or edit the list as you like.
 - **Full screen → PIP automatically** — switching a video to full screen turns it into a small always-on-top window. Drag it anywhere, resize it from the edges.
 - **Download button that appears only when it can work** — it slides in once a savable video is ready. It does not appear for ads or live streams.
-- **Format and quality of your choice** — Original / MP4 / MP3, 720p / 1080p / Best quality.
-- **Download list window** — thumbnails and progress at a glance, with a Windows notification when a download finishes.
-- **Wide site support** — a widely used download engine (yt-dlp) is built in; for sites it does not know, SecretVideo finds the playing file itself and saves it.
+- **Format and quality of your choice** — Original / MP4 / MP3, 720p / 1080p / Best quality. MP3 files get the video thumbnail as album art.
+- **Download list window** — thumbnails and progress at a glance. Up to 3 downloads run together, with a Windows notification when each one finishes.
+- **Wide site support** — a widely used download engine (yt-dlp) is built in, so videos can be saved from a great many video sites, and on other sites the video that is playing can be saved too.
 - **Stay signed in** — log in to a site inside SecretVideo and member-only videos can be watched and saved as well.
 - **Ad blocking** — uBlock Origin Lite is built in and can be turned on or off from the menu. It updates itself to the latest release.
 - **Full-page capture** — `Ctrl+P` saves the entire page, including everything below the fold, as a PNG.
 - **Screen recording** — the Record button or `Ctrl+R` records what you are watching as an MP4. Only SecretVideo's own sound is recorded.
 - **Settings window** — save options, quality, PIP, hardware acceleration, extensions and shortcuts in one window. Shortcuts can be changed to any key you like.
+- **Dark look** — the program itself uses a dark theme, and websites that support a dark theme are shown dark as well.
 - **Remembers your windows** — main window position/size/maximized state, PIP window position and size, download list position.
 
 ## Download / Installation
@@ -42,7 +43,7 @@ Ad blocking is on by default, `Ctrl+P` saves the whole page you are looking at a
 | Installer | [Download](https://down.kilho.net/secretvideo?lang=en) |
 | Portable (ZIP) | [Download](https://down.kilho.net/secretvideo?lang=en&nosetup) |
 
-SecretVideo can be used as a portable app: unzip anywhere and run `SecretVideo.exe`.
+SecretVideo can be used as a portable app: unzip anywhere and run `SecretVideo.exe`. The installer lets you choose whether to create a desktop shortcut.
 
 **On first launch** it downloads the components needed for saving videos (download engine, converter, ad blocker). Wait for the progress window to finish. This happens once; afterwards it only downloads again when a component has changed.
 
@@ -55,25 +56,26 @@ SecretVideo can be used as a portable app: unzip anywhere and run `SecretVideo.e
 3. If the video can be saved, a **Download button** (↓) appears on the right of the address bar. Click it and saving starts right away.
 4. The **Download list** window opens automatically and shows progress. When it finishes, a Windows notification appears; click it to open the save folder.
 
-The default save folder is your PC's **Downloads** folder. Change it in the menu (⋮) → **Folder Settings**, or open it with **Open Folder**.
+The default save folder is your PC's **Downloads** folder. Change it in the menu (☰) → **Folder Settings**, or open it with **Open Folder**.
 
 ### The window
 
 | Control | What it does |
 |---|---|
+| ☰ | Menu |
 | ◀ ▶ | Back / Forward |
-| ⟳ / ✕ | Reload (Stop while a page is loading) |
-| Address bar | Type an address to go there, or type words to search |
-| ● / ■ | Record / Stop recording |
+| Address bar | Normally shows the title of the page you are viewing. Hover over it or click it and it widens so you can type an address, or type words to search |
+| ⌂ | Back to the site home screen (inside the address bar) |
+| ⟳ / ✕ | Reload (Stop while a page is loading; inside the address bar) |
+| ● / ■ | Record / Stop recording (inside the address bar; always visible while recording) |
 | ↓ | Download button — appears only when a savable video is ready |
-| ⋮ | Menu |
 
-The window title follows the page title. If a site tries to open a new window, SecretVideo opens it in the current window instead.
+The address bar sits inside the title bar at the very top, leaving more room for the web page. Drag an empty spot between the buttons to move the window. When a site opens a new window, SecretVideo opens it in the current window; small windows such as login windows open separately.
 
 ### How to…
 
 **Save a YouTube video as MP3**
-Menu → **Format Settings → MP3**, then click the Download button on the video page. Only the audio is downloaded and converted to MP3. The quality setting has no effect on MP3.
+Menu → **Format Settings → MP3**, then click the Download button on the video page. Only the audio is downloaded and converted to MP3, with the video thumbnail added as album art so the cover shows in File Explorer and phone music apps. The quality setting has no effect on MP3.
 
 **Get a file that plays on a TV or other devices**
 Choose **Format Settings → MP4**. For the same resolution SecretVideo prefers the widely compatible H.264 format, so the file is less likely to refuse to play in a basic player or on a TV. **Original** saves what the site provides as is (merged into MP4 when needed).
@@ -81,8 +83,8 @@ Choose **Format Settings → MP4**. For the same resolution SecretVideo prefers 
 **Save space, or get the best quality**
 Under **Download Quality** choose **720p**, **1080p** (default) or **Best quality**. 720p and 1080p mean "up to that resolution": if it is not available, the next one down is used.
 
-**Downloads keep failing or stalling**
-Try **Download Speed → Stable**. It downloads one part at a time, which copes well with an unreliable connection. If your connection is fast, **Fast** (several parts at once) is much quicker. The default is **Normal**.
+**On Wi-Fi or on the go, when the connection is uneven**
+Choose **Download Speed → Stable**. It downloads one part at a time, so downloads keep going steadily even when the connection is uneven. If your connection is fast, **Fast** (several parts at once) is much quicker. The default is **Normal**.
 
 **Member-only videos that need a login**
 Sign in to the site inside SecretVideo as you normally would. The login is kept, so from then on member videos play directly, and the Download button appears whenever a video can be saved.
@@ -112,7 +114,7 @@ Switch a video to **full screen** and SecretVideo automatically turns into a sma
 Press `Ctrl+P`. The **entire page** — not just the visible part, but everything below the fold — is saved to the save folder as `SecretVideo-001.png` and a notification appears. Handy for keeping posts, comments or subtitle screens.
 
 **Keeping what you are watching as a video**
-Click the **Record** button (●) to the right of the address bar, or press `Ctrl+R`. Recording starts and the button turns into ■. Click it again to stop; the video is saved to the save folder with a name such as `SecretVideo-001.mp4` and a notification appears.
+Hover over the address bar and click the **Record** button (●) that appears at its right end, or press `Ctrl+R`. Recording starts and the button turns into ■. Click it again to stop; the video is saved to the save folder with a name such as `SecretVideo-001.mp4` and a notification appears.
 - Only **sound coming from SecretVideo** is recorded. Music from other programs and Windows notification sounds are left out.
 - If you move the window while recording, the recording follows it. The recording size is the window size when you start, so set the size you want first.
 - If you close the program while recording, the video recorded so far is finished and saved.
@@ -125,6 +127,7 @@ Open it any time from Menu → **Download List**. Each row shows a thumbnail, ti
 - **Double-click**: open the downloaded file
 - **Delete key**: remove from the list
 - **Right-click**: Go to Source / Open Folder / View Log / Delete
+- When you download several videos, up to 3 run together and the rest wait their turn.
 - Closing the window or pressing `ESC` only hides it; downloads continue.
 - Clicking the Download button on a video that is already downloaded or downloading opens this window and shows its status.
 
@@ -149,7 +152,7 @@ SecretVideo is a tool for watching and keeping (saving and recording) videos you
 
 ## Configuration
 
-Change everything in one window from Menu (⋮) → **Settings** (General, Extensions, Shortcuts). Frequently used items can also be changed directly from the menu. Changes apply immediately and are saved automatically.
+Change everything in one window from Menu (☰) → **Settings** (General, Extensions, Shortcuts). **About** shows the version and open-source notices. Frequently used items can also be changed directly from the menu. Changes apply immediately and are saved automatically.
 
 | Item | What it sets | Default |
 |---|---|---|

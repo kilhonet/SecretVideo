@@ -22,17 +22,18 @@ Le blocage des publicités est activé par défaut, `Ctrl+P` enregistre la page 
 
 ## Fonctionnalités
 
-- **Écran d'accueil des sites** — YouTube, Twitch, TikTok, CHZZK, Netflix, TVING, Wavve, Watcha, Coupang Play et bien d'autres réunis au même endroit. Ajoutez ou modifiez la liste à votre guise.
+- **Écran d'accueil des sites** — YouTube, Netflix, TVING, Wavve, Coupang Play, Disney+, Watcha, Laftel, Prime Video, Apple TV+, CHZZK, TikTok et bien d'autres réunis au même endroit. Ajoutez ou modifiez la liste à votre guise.
 - **Plein écran → PIP automatique** — passer une vidéo en plein écran la transforme en une petite fenêtre toujours au premier plan. Déplacez-la où vous voulez, redimensionnez-la par les bords.
 - **Un bouton de téléchargement qui n'apparaît que lorsqu'il peut fonctionner** — il glisse à l'écran dès qu'une vidéo enregistrable est prête. Il n'apparaît ni pour les publicités ni pour les directs.
-- **Format et qualité au choix** — Original / MP4 / MP3, 720p / 1080p / Meilleure qualité.
-- **Fenêtre de liste des téléchargements** — vignettes et progression en un coup d'œil, avec une notification Windows à la fin.
-- **Large prise en charge des sites** — un moteur de téléchargement très répandu (yt-dlp) est intégré ; pour les sites qu'il ne connaît pas, SecretVideo repère lui-même le fichier en cours de lecture et l'enregistre.
+- **Format et qualité au choix** — Original / MP4 / MP3, 720p / 1080p / Meilleure qualité. Les MP3 reçoivent la vignette de la vidéo comme pochette.
+- **Fenêtre de liste des téléchargements** — vignettes et progression en un coup d'œil. Jusqu'à 3 téléchargements se font en même temps, avec une notification Windows à la fin de chacun.
+- **Large prise en charge des sites** — un moteur de téléchargement très répandu (yt-dlp) est intégré : vous pouvez enregistrer les vidéos d'un très grand nombre de sites vidéo, et sur les autres sites, la vidéo en cours de lecture peut aussi être enregistrée.
 - **Rester connecté** — connectez-vous à un site dans SecretVideo et les vidéos réservées aux membres peuvent aussi être regardées et enregistrées.
 - **Blocage des publicités** — uBlock Origin Lite est intégré et s'active ou se désactive depuis le menu. Il se met à jour tout seul vers la dernière version.
 - **Capture de page entière** — `Ctrl+P` enregistre toute la page, y compris ce qui se trouve sous la ligne de flottaison, en PNG.
 - **Enregistrement de l'écran** — le bouton Enregistrer ou `Ctrl+R` enregistre ce que vous regardez en MP4. Seul le son de SecretVideo est enregistré.
 - **Fenêtre de paramètres** — options d'enregistrement, qualité, PIP, accélération matérielle, extensions et raccourcis dans une seule fenêtre. Les raccourcis peuvent être remplacés par la touche de votre choix.
+- **Apparence sombre** — le programme lui-même utilise un thème sombre, et les sites web qui proposent un thème sombre s'affichent aussi en sombre.
 - **Mémorise vos fenêtres** — position/taille/état agrandi de la fenêtre principale, position et taille de la fenêtre PIP, position de la liste des téléchargements.
 
 ## Téléchargement / Installation
@@ -42,7 +43,7 @@ Le blocage des publicités est activé par défaut, `Ctrl+P` enregistre la page 
 | Installateur | [Télécharger](https://down.kilho.net/secretvideo?lang=fr) |
 | Portable (ZIP) | [Télécharger](https://down.kilho.net/secretvideo?lang=fr&nosetup) |
 
-SecretVideo peut s'utiliser en version portable : décompressez le ZIP où vous voulez et lancez `SecretVideo.exe`.
+SecretVideo peut s'utiliser en version portable : décompressez le ZIP où vous voulez et lancez `SecretVideo.exe`. Le programme d'installation vous laisse choisir de créer ou non un raccourci sur le bureau.
 
 **Au premier lancement**, il télécharge les composants nécessaires à l'enregistrement des vidéos (moteur de téléchargement, convertisseur, bloqueur de publicités). Attendez la fin de la fenêtre de progression. Cela ne se produit qu'une fois ; ensuite, il ne retélécharge que si un composant a changé.
 
@@ -55,25 +56,26 @@ SecretVideo peut s'utiliser en version portable : décompressez le ZIP où vous 
 3. Si la vidéo peut être enregistrée, un **bouton de téléchargement** (↓) apparaît à droite de la barre d'adresse. Cliquez dessus et l'enregistrement démarre immédiatement.
 4. La fenêtre **Liste des téléchargements** s'ouvre automatiquement et affiche la progression. À la fin, une notification Windows apparaît ; cliquez dessus pour ouvrir le dossier de destination.
 
-Le dossier de destination par défaut est le dossier **Téléchargements** de votre PC. Modifiez-le dans le menu (⋮) → **Paramètres du dossier**, ou ouvrez-le avec **Ouvrir le dossier**.
+Le dossier de destination par défaut est le dossier **Téléchargements** de votre PC. Modifiez-le dans le menu (☰) → **Paramètres du dossier**, ou ouvrez-le avec **Ouvrir le dossier**.
 
 ### La fenêtre
 
 | Commande | Rôle |
 |---|---|
+| ☰ | Menu |
 | ◀ ▶ | Précédent / Suivant |
-| ⟳ / ✕ | Recharger (Arrêter pendant le chargement d'une page) |
-| Barre d'adresse | Saisissez une adresse pour y aller, ou des mots pour lancer une recherche |
-| ● / ■ | Enregistrer / Arrêter l'enregistrement |
+| Barre d'adresse | Affiche normalement le titre de la page consultée. Survolez-la ou cliquez dessus : elle s'élargit pour que vous saisissiez une adresse, ou des mots pour lancer une recherche |
+| ⌂ | Retour à l'écran d'accueil des sites (dans la barre d'adresse) |
+| ⟳ / ✕ | Recharger (Arrêter pendant le chargement d'une page ; dans la barre d'adresse) |
+| ● / ■ | Enregistrer / Arrêter l'enregistrement (dans la barre d'adresse ; toujours visible pendant l'enregistrement) |
 | ↓ | Bouton de téléchargement — n'apparaît que lorsqu'une vidéo enregistrable est prête |
-| ⋮ | Menu |
 
-Le titre de la fenêtre suit le titre de la page. Si un site tente d'ouvrir une nouvelle fenêtre, SecretVideo l'ouvre dans la fenêtre actuelle.
+La barre d'adresse se trouve dans la barre de titre, tout en haut, ce qui laisse plus de place à la page web. Faites glisser un espace libre entre les boutons pour déplacer la fenêtre. Quand un site ouvre une nouvelle fenêtre, SecretVideo l'ouvre dans la fenêtre actuelle ; les petites fenêtres, comme celles de connexion, s'ouvrent à part.
 
 ### Comment…
 
 **Enregistrer une vidéo YouTube en MP3**
-Menu → **Paramètres du format → MP3**, puis cliquez sur le bouton de téléchargement sur la page de la vidéo. Seul l'audio est téléchargé et converti en MP3. Le réglage de qualité n'a aucun effet sur le MP3.
+Menu → **Paramètres du format → MP3**, puis cliquez sur le bouton de téléchargement sur la page de la vidéo. Seul l'audio est téléchargé et converti en MP3, avec la vignette de la vidéo comme pochette, pour que la couverture s'affiche dans l'Explorateur de fichiers et dans les applis musicales du téléphone. Le réglage de qualité n'a aucun effet sur le MP3.
 
 **Obtenir un fichier lisible sur un téléviseur ou d'autres appareils**
 Choisissez **Paramètres du format → MP4**. À résolution égale, SecretVideo privilégie le format H.264, largement compatible, de sorte que le fichier a moins de chances de refuser de se lire sur un lecteur basique ou un téléviseur. **Original** enregistre tel quel ce que fournit le site (fusionné en MP4 si nécessaire).
@@ -81,8 +83,8 @@ Choisissez **Paramètres du format → MP4**. À résolution égale, SecretVideo
 **Économiser de l'espace, ou obtenir la meilleure qualité**
 Sous **Qualité de téléchargement**, choisissez **720p**, **1080p** (par défaut) ou **Meilleure qualité**. 720p et 1080p signifient « jusqu'à cette résolution » : si elle n'est pas disponible, la résolution immédiatement inférieure est utilisée.
 
-**Les téléchargements échouent ou se bloquent souvent**
-Essayez **Vitesse de téléchargement → Stable**. Il télécharge un fragment à la fois, ce qui résiste bien à une connexion peu fiable. Si votre connexion est rapide, **Rapide** (plusieurs fragments à la fois) est bien plus véloce. La valeur par défaut est **Normale**.
+**En Wi-Fi ou en déplacement, quand la connexion est irrégulière**
+Choisissez **Vitesse de téléchargement → Stable**. Il télécharge un fragment à la fois, si bien que le téléchargement avance régulièrement même quand la connexion est irrégulière. Si votre connexion est rapide, **Rapide** (plusieurs fragments à la fois) est bien plus véloce. La valeur par défaut est **Normale**.
 
 **Vidéos réservées aux membres nécessitant une connexion**
 Connectez-vous au site dans SecretVideo comme vous le feriez normalement. La connexion est conservée : dès lors, les vidéos réservées aux membres se lisent directement et le bouton de téléchargement apparaît chaque fois qu'une vidéo peut être enregistrée.
@@ -112,7 +114,7 @@ Passez une vidéo en **plein écran** et SecretVideo se transforme automatiqueme
 Appuyez sur `Ctrl+P`. **La page entière** — pas seulement la partie visible, mais tout ce qui se trouve en dessous — est enregistrée dans le dossier de destination sous un nom comme `SecretVideo-001.png`, et une notification apparaît. Pratique pour conserver des publications, des commentaires ou des écrans sous-titrés.
 
 **Garder ce que vous regardez sous forme de vidéo**
-Cliquez sur le bouton **Enregistrer** (●) à droite de la barre d'adresse, ou appuyez sur `Ctrl+R`. L'enregistrement démarre et le bouton devient ■. Cliquez à nouveau pour arrêter ; la vidéo est enregistrée dans le dossier de destination sous un nom comme `SecretVideo-001.mp4`, et une notification apparaît.
+Survolez la barre d'adresse et cliquez sur le bouton **Enregistrer** (●) qui apparaît à son extrémité droite, ou appuyez sur `Ctrl+R`. L'enregistrement démarre et le bouton devient ■. Cliquez à nouveau pour arrêter ; la vidéo est enregistrée dans le dossier de destination sous un nom comme `SecretVideo-001.mp4`, et une notification apparaît.
 - Seul le **son produit par SecretVideo** est enregistré. La musique d'autres programmes et les sons de notification de Windows sont exclus.
 - Si vous déplacez la fenêtre pendant l'enregistrement, celui-ci la suit. La taille de l'enregistrement est celle de la fenêtre au démarrage : réglez-la d'abord.
 - Si vous fermez le programme pendant l'enregistrement, la vidéo enregistrée jusque-là est finalisée et enregistrée.
@@ -121,10 +123,11 @@ Cliquez sur le bouton **Enregistrer** (●) à droite de la barre d'adresse, ou 
 Le blocage des publicités (uBlock Origin Lite) est activé par défaut. Si un site précis ne fonctionne pas correctement, désactivez-le temporairement dans Menu → **Extensions** (ou **Paramètres → Extensions**). Quand une nouvelle version du bloqueur sort, elle est remplacée automatiquement au prochain lancement.
 
 **Gérer les fichiers téléchargés (fenêtre Liste des téléchargements)**
-Ouvrez-la à tout moment via Menu → **Liste des téléchargements**. Chaque ligne affiche une vignette, le titre, la source et l'état (Inactif → Analyse → Réception → Conversion → Terminé), et le fond de la ligne indique la progression.
+Ouvrez-la à tout moment via Menu → **Liste des téléchargements**. Chaque ligne affiche une vignette, le titre, la source et l'état (Attente → Scan → Récep. → Conv → Fait.), et le fond de la ligne indique la progression.
 - **Double-clic** : ouvrir le fichier téléchargé
 - **Touche Suppr** : retirer de la liste
-- **Clic droit** : Aller à la source / Ouvrir le dossier / Voir le journal / Supprimer
+- **Clic droit** : Aller à la source / Ouvrir le dossier / Voir le log / Supprimer
+- Si vous téléchargez plusieurs vidéos, jusqu'à 3 se font en même temps et les autres attendent leur tour.
 - Fermer la fenêtre ou appuyer sur `Échap` ne fait que la masquer ; les téléchargements continuent.
 - Cliquer sur le bouton de téléchargement d'une vidéo déjà téléchargée ou en cours ouvre cette fenêtre et affiche son état.
 
@@ -149,7 +152,7 @@ SecretVideo est un outil pour regarder et conserver (télécharger et enregistre
 
 ## Configuration
 
-Tout se modifie dans une seule fenêtre via Menu (⋮) → **Paramètres** (Général, Extensions, Raccourcis). Les éléments les plus utilisés se modifient aussi directement depuis le menu. Les changements s'appliquent immédiatement et s'enregistrent automatiquement.
+Tout se modifie dans une seule fenêtre via Menu (☰) → **Paramètres** (Général, Extensions, Raccourcis). **À propos** affiche la version et les mentions open source. Les éléments les plus utilisés se modifient aussi directement depuis le menu. Les changements s'appliquent immédiatement et s'enregistrent automatiquement.
 
 | Élément | Ce qu'il règle | Par défaut |
 |---|---|---|
