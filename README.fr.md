@@ -16,7 +16,7 @@
 
 SecretVideo est un lecteur de type navigateur conçu pour les sites de vidéos. Choisissez un site sur l'écran d'accueil et il s'ouvre aussitôt ; lorsque vous passez une vidéo en plein écran, elle se transforme en une petite **fenêtre PIP** pour continuer à regarder tout en faisant autre chose.
 
-Lorsque la vidéo que vous regardez peut être enregistrée, un **bouton de téléchargement** apparaît à côté de la barre d'adresse. Un clic l'enregistre dans le format et la qualité choisis — original, MP4 ou MP3. Les sites nécessitant une connexion fonctionnent aussi : connectez-vous une fois dans SecretVideo et la session est conservée.
+Lorsque la vidéo que vous regardez peut être enregistrée, un **bouton de téléchargement** apparaît à côté de la barre d'adresse. Un clic l'enregistre dans le format et la qualité choisis — original, MP4 ou MP3 — ou enregistre uniquement les sous-titres en SRT. Les sites nécessitant une connexion fonctionnent aussi : connectez-vous une fois dans SecretVideo et la session est conservée.
 
 Le blocage des publicités est activé par défaut, `Ctrl+P` enregistre la page entière que vous consultez sous forme d'image, et `Ctrl+R` enregistre ce que vous regardez, avec le son, sous forme de vidéo.
 
@@ -24,8 +24,9 @@ Le blocage des publicités est activé par défaut, `Ctrl+P` enregistre la page 
 
 - **Écran d'accueil des sites** — YouTube, Netflix, TVING, Wavve, Coupang Play, Disney+, Watcha, Laftel, Prime Video, Apple TV+, CHZZK, TikTok et bien d'autres réunis au même endroit. Ajoutez ou modifiez la liste à votre guise.
 - **Plein écran → PIP automatique** — passer une vidéo en plein écran la transforme en une petite fenêtre toujours au premier plan. Déplacez-la où vous voulez, redimensionnez-la par les bords.
-- **Un bouton de téléchargement qui n'apparaît que lorsqu'il peut fonctionner** — il glisse à l'écran dès qu'une vidéo enregistrable est prête. Il n'apparaît ni pour les publicités ni pour les directs.
-- **Format et qualité au choix** — Original / MP4 / MP3, 720p / 1080p / Meilleure qualité. Les MP3 reçoivent la vignette de la vidéo comme pochette.
+- **Un bouton de téléchargement qui n'apparaît que lorsqu'il peut fonctionner** — il glisse à l'écran dès qu'une vidéo enregistrable est prête.
+- **Format et qualité au choix** — Original / MP4 / MP3 / SRT (sous-titres seuls), 720p / 1080p / Meilleure qualité. Les MP3 reçoivent la vignette de la vidéo comme pochette.
+- **Sous-titres enregistrés avec la vidéo** — quand la page charge un fichier de sous-titres, il est enregistré sous le même nom que la vidéo.
 - **Fenêtre de liste des téléchargements** — vignettes et progression en un coup d'œil. Jusqu'à 3 téléchargements se font en même temps, avec une notification Windows à la fin de chacun.
 - **Large prise en charge des sites** — un moteur de téléchargement très répandu (yt-dlp) est intégré : vous pouvez enregistrer les vidéos d'un très grand nombre de sites vidéo, et sur les autres sites, la vidéo en cours de lecture peut aussi être enregistrée.
 - **Rester connecté** — connectez-vous à un site dans SecretVideo et les vidéos réservées aux membres peuvent aussi être regardées et enregistrées.
@@ -75,7 +76,13 @@ La barre d'adresse se trouve dans la barre de titre, tout en haut, ce qui laisse
 ### Comment…
 
 **Enregistrer une vidéo YouTube en MP3**
-Menu → **Paramètres du format → MP3**, puis cliquez sur le bouton de téléchargement sur la page de la vidéo. Seul l'audio est téléchargé et converti en MP3, avec la vignette de la vidéo comme pochette, pour que la couverture s'affiche dans l'Explorateur de fichiers et dans les applis musicales du téléphone. Le réglage de qualité n'a aucun effet sur le MP3.
+Menu → **Paramètres du format → MP3**, puis cliquez sur le bouton de téléchargement sur la page de la vidéo. Seul l'audio est téléchargé et converti en MP3, avec la vignette de la vidéo comme pochette, pour que la couverture s'affiche dans l'Explorateur de fichiers et dans les applis musicales du téléphone.
+
+**Enregistrer aussi les sous-titres**
+Lisez la vidéo avec les **sous-titres activés** dans le lecteur, puis cliquez sur le bouton de téléchargement. Le fichier de sous-titres chargé par la page (SMI, SRT, VTT, ASS ou SSA) est enregistré sous le même nom que la vidéo, par exemple `Titre.mp4` et `Titre.srt` ; les sous-titres s'affichent ainsi quand vous l'ouvrez dans un lecteur vidéo.
+
+**Enregistrer uniquement les sous-titres, sans la vidéo**
+Choisissez Menu → **Paramètres du format → SRT** et cliquez sur le bouton de téléchargement : seuls les sous-titres sont enregistrés, dans un fichier SRT. Quand il existe des sous-titres en plusieurs langues, comme sur YouTube, SecretVideo choisit d'abord la langue de son interface, puis la langue d'origine de la vidéo ; si aucun sous-titre n'a été mis en ligne, il prend les sous-titres automatiques dans la langue d'origine. Pour enregistrer à nouveau des vidéos, rétablissez le format précédent.
 
 **Obtenir un fichier lisible sur un téléviseur ou d'autres appareils**
 Choisissez **Paramètres du format → MP4**. À résolution égale, SecretVideo privilégie le format H.264, largement compatible, de sorte que le fichier a moins de chances de refuser de se lire sur un lecteur basique ou un téléviseur. **Original** enregistre tel quel ce que fournit le site (fusionné en MP4 si nécessaire).
@@ -90,13 +97,13 @@ Choisissez **Vitesse de téléchargement → Stable**. Il télécharge un fragme
 Connectez-vous au site dans SecretVideo comme vous le feriez normalement. La connexion est conservée : dès lors, les vidéos réservées aux membres se lisent directement et le bouton de téléchargement apparaît chaque fois qu'une vidéo peut être enregistrée.
 
 **Télécharger une playlist entière**
-Sur une page de playlist YouTube, cliquez sur le bouton de téléchargement pour télécharger toute la liste, vidéo après vidéo. Les listes **Mix / Radio** générées automatiquement font exception : seule la vidéo que vous regardez est téléchargée.
+Sur une page de playlist YouTube, cliquez sur le bouton de téléchargement pour télécharger toute la liste, vidéo après vidéo.
 
 **Sites où l'on passe d'une vidéo à l'autre en faisant défiler (TikTok et similaires)**
 SecretVideo repère la vidéo en cours de lecture même si l'adresse de la page ne change pas ; faites simplement défiler jusqu'à celle qui vous plaît et cliquez sur le bouton de téléchargement.
 
 **Sites de streaming comme CHZZK et Twitch**
-Les rediffusions (VOD) et les clips peuvent être enregistrés. **Les directs ne peuvent pas être enregistrés**, et le bouton de téléchargement n'apparaît pas pour eux.
+Lancez une rediffusion (VOD) ou un clip : le bouton de téléchargement apparaît et vous pouvez l'enregistrer aussitôt.
 
 **Anciens liens Naver TV et clips Naver**
 Les vidéos de Naver TV ont été transférées vers les clips Naver, mais si vous ouvrez une ancienne adresse Naver TV ou un lien copié depuis la recherche Naver, vous pouvez toujours enregistrer la vidéo directement depuis le lecteur de clips. En faisant défiler jusqu'à la vidéo suivante, c'est celle que vous regardez qui est enregistrée.
@@ -105,7 +112,8 @@ Les vidéos de Naver TV ont été transférées vers les clips Naver, mais si vo
 Passez une vidéo en **plein écran** et SecretVideo se transforme automatiquement en une petite fenêtre PIP toujours au premier plan.
 - **Faites glisser** la fenêtre pour la déplacer.
 - Saisissez un **bord** pour la redimensionner.
-- Menu **clic droit** : Revenir à la fenêtre normale / Toujours au premier plan activé ou non / Quitter.
+- Menu **clic droit** : Revenir à la fenêtre normale / Passer en plein écran / Toujours au premier plan activé ou non / Quitter.
+- **Passer en plein écran** occupe tout l'écran. Appuyez sur `Échap` pour revenir à la fenêtre d'origine.
 - Lorsque le site quitte le plein écran, la fenêtre retrouve sa taille et sa position précédentes.
 - La position et la taille de la fenêtre PIP sont mémorisées pour la prochaine fois.
 - Si vous ne voulez pas de ce comportement, désactivez Menu → **Activer le PIP en passant en plein écran**. Le plein écran occupera alors tout le moniteur, comme dans un navigateur classique.
@@ -130,12 +138,16 @@ Ouvrez-la à tout moment via Menu → **Liste des téléchargements**. Chaque li
 - Si vous téléchargez plusieurs vidéos, jusqu'à 3 se font en même temps et les autres attendent leur tour.
 - Fermer la fenêtre ou appuyer sur `Échap` ne fait que la masquer ; les téléchargements continuent.
 - Cliquer sur le bouton de téléchargement d'une vidéo déjà téléchargée ou en cours ouvre cette fenêtre et affiche son état.
+- Si vous fermez SecretVideo avant la fin de tous les téléchargements, il indique combien il en reste et demande s'il faut quitter.
 
 **Télécharger deux fois la même vidéo**
 Si un fichier du même nom existe déjà, il n'est pas écrasé ; un numéro tel que `(1)`, `(2)` est ajouté.
 
 **Modifier l'écran d'accueil des sites**
 Utilisez **Edit** sur l'écran d'accueil pour ajouter ou retirer des sites, et **Reset** pour rétablir la liste par défaut. Ne garder que les sites que vous utilisez vraiment rend le démarrage plus rapide.
+
+**Reprendre à la page de la dernière fois**
+Réglez Menu → **Paramètres → Général → Reprendre la dernière page au démarrage** sur **Activé** : au prochain lancement, SecretVideo ouvre la dernière page consultée au lieu de l'écran d'accueil des sites. Repasser sur **Désactivé** efface aussi l'adresse mémorisée.
 
 **Changer les raccourcis**
 Dans Menu → **Paramètres → Raccourcis**, changez **Capture d'écran** (par défaut `Ctrl+P`) et **Démarrer/arrêter l'enregistrement** (par défaut `Ctrl+R`). Cliquez sur un champ : « Appuyez sur une touche… » s'affiche ; appuyez sur la touche voulue et elle est attribuée aussitôt.
@@ -157,17 +169,18 @@ Tout se modifie dans une seule fenêtre via Menu (☰) → **Paramètres** (Gén
 | Élément | Ce qu'il règle | Par défaut |
 |---|---|---|
 | Paramètres du dossier / Ouvrir le dossier | Où les fichiers sont enregistrés | Dossier Téléchargements |
-| Paramètres du format | Original / MP4 / MP3 | Original |
+| Paramètres du format | Original / MP4 / MP3 / SRT (sous-titres seuls) | Original |
 | Vitesse de téléchargement | Stable / Normale / Rapide | Normale |
 | Qualité de téléchargement | 720p / 1080p / Meilleure qualité | 1080p |
 | Liste des téléchargements | Afficher ou masquer la fenêtre de liste | S'ouvre seule au démarrage d'un téléchargement |
+| Reprendre la dernière page au démarrage | Activé / Désactivé | Désactivé |
 | Activer le PIP en passant en plein écran | Transformer le plein écran en fenêtre PIP | Activé |
 | Extensions | Blocage des publicités activé ou non | Activé |
 | Accélération matérielle | Activé / Désactivé (au redémarrage) | Activé |
 | Raccourci — Capture d'écran | Enregistrer la page entière comme image | `Ctrl+P` |
 | Raccourci — Démarrer/arrêter l'enregistrement | Enregistrement de l'écran | `Ctrl+R` |
 
-La langue de l'interface suit le format régional de Windows (coréen, anglais, japonais, chinois, russe, italien, français ou espagnol ; toute autre → anglais).
+La langue de l'interface suit le format régional de Windows (coréen, anglais, japonais, chinois, russe, italien, français ou espagnol).
 
 ## Configuration requise
 

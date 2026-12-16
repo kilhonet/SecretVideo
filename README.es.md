@@ -16,7 +16,7 @@
 
 SecretVideo es un reproductor tipo navegador creado para sitios de vídeo. Elige un sitio en la pantalla de inicio y se abre al instante; cuando pones un vídeo a pantalla completa, se convierte en una pequeña **ventana PIP** para que sigas viéndolo mientras haces otra cosa.
 
-Cuando el vídeo que estás viendo se puede guardar, aparece un **botón de descarga** junto a la barra de direcciones. Con un clic se guarda en el formato y la calidad que hayas elegido: original, MP4 o MP3. Los sitios que requieren inicio de sesión también funcionan: inicia sesión una vez dentro de SecretVideo y la sesión se mantiene.
+Cuando el vídeo que estás viendo se puede guardar, aparece un **botón de descarga** junto a la barra de direcciones. Con un clic se guarda en el formato y la calidad que hayas elegido: original, MP4 o MP3; también puedes guardar solo los subtítulos en SRT. Los sitios que requieren inicio de sesión también funcionan: inicia sesión una vez dentro de SecretVideo y la sesión se mantiene.
 
 El bloqueo de anuncios viene activado, `Ctrl+P` guarda la página completa que estás viendo como imagen y `Ctrl+R` graba lo que estás viendo, con sonido, como vídeo.
 
@@ -24,8 +24,9 @@ El bloqueo de anuncios viene activado, `Ctrl+P` guarda la página completa que e
 
 - **Pantalla de inicio con sitios** — YouTube, Netflix, TVING, Wavve, Coupang Play, Disney+, Watcha, Laftel, Prime Video, Apple TV+, CHZZK, TikTok y más en un solo lugar. Añade o edita la lista como quieras.
 - **Pantalla completa → PIP automático** — al poner un vídeo a pantalla completa se convierte en una pequeña ventana siempre visible. Arrástrala donde quieras y cambia su tamaño desde los bordes.
-- **Botón de descarga que solo aparece cuando puede funcionar** — se desliza cuando hay un vídeo listo para guardar. No aparece con anuncios ni con emisiones en directo.
-- **Formato y calidad a tu elección** — Original / MP4 / MP3, 720p / 1080p / Mejor calidad. Los MP3 llevan la miniatura del vídeo como carátula.
+- **Botón de descarga que solo aparece cuando puede funcionar** — se desliza cuando hay un vídeo listo para guardar.
+- **Formato y calidad a tu elección** — Original / MP4 / MP3 / SRT (solo subtítulos), 720p / 1080p / Mejor calidad. Los MP3 llevan la miniatura del vídeo como carátula.
+- **Subtítulos incluidos** — cuando la página carga un archivo de subtítulos, se guarda con el mismo nombre que el vídeo.
 - **Ventana de lista de descargas** — miniaturas y progreso de un vistazo. Se descargan hasta 3 a la vez, con una notificación de Windows al terminar cada una.
 - **Amplia compatibilidad de sitios** — incorpora un motor de descarga muy extendido (yt-dlp), así que puedes guardar vídeos de muchísimos sitios de vídeo, y en otros sitios también puedes guardar el vídeo que se está reproduciendo.
 - **Sesión iniciada** — inicia sesión en un sitio dentro de SecretVideo y podrás ver y guardar también los vídeos solo para miembros.
@@ -75,7 +76,13 @@ La barra de direcciones está dentro de la barra de título, en la parte superio
 ### Cómo…
 
 **Guardar un vídeo de YouTube como MP3**
-Menú → **Configuración de formato → MP3** y luego pulsa el botón de descarga en la página del vídeo. Solo se descarga el audio y se convierte a MP3, con la miniatura del vídeo como carátula, para que la portada se vea en el Explorador de archivos y en las apps de música del móvil. El ajuste de calidad no afecta al MP3.
+Menú → **Configuración de formato → MP3** y luego pulsa el botón de descarga en la página del vídeo. Solo se descarga el audio y se convierte a MP3, con la miniatura del vídeo como carátula, para que la portada se vea en el Explorador de archivos y en las apps de música del móvil.
+
+**Guardar también los subtítulos**
+Reproduce el vídeo con los **subtítulos activados** en el reproductor y pulsa el botón de descarga. El archivo de subtítulos que cargó la página (SMI, SRT, VTT, ASS o SSA) se guarda con el mismo nombre que el vídeo, como `Título.mp4` y `Título.srt`, así que los subtítulos aparecen al abrirlo en un reproductor de vídeo.
+
+**Guardar solo los subtítulos, sin el vídeo**
+Elige Menú → **Configuración de formato → SRT** y pulsa el botón de descarga: solo se guardan los subtítulos, en un archivo SRT. Cuando hay subtítulos en varios idiomas, como en YouTube, SecretVideo elige primero el idioma de su interfaz y después el idioma original del vídeo; si no se subieron subtítulos, toma los automáticos en el idioma original. Para volver a guardar vídeos, restablece el formato anterior.
 
 **Obtener un archivo que se reproduzca en un televisor u otros dispositivos**
 Elige **Configuración de formato → MP4**. A igual resolución, SecretVideo prefiere el formato H.264, ampliamente compatible, así que es menos probable que el archivo no se abra en un reproductor básico o en un televisor. **Original** guarda lo que ofrece el sitio tal cual (unido en MP4 cuando hace falta).
@@ -90,13 +97,13 @@ Elige **Velocidad de descarga → Estable**. Descarga las partes de una en una, 
 Inicia sesión en el sitio dentro de SecretVideo como lo harías normalmente. La sesión se conserva, así que a partir de entonces los vídeos de miembros se reproducen directamente y el botón de descarga aparece siempre que un vídeo se puede guardar.
 
 **Descargar una lista de reproducción completa**
-En una página de lista de reproducción de YouTube, pulsa el botón de descarga para descargar toda la lista una tras otra. Las listas **Mix / Radio** generadas automáticamente son la excepción: solo se descarga el vídeo que estás viendo.
+En una página de lista de reproducción de YouTube, pulsa el botón de descarga para descargar toda la lista una tras otra.
 
 **Sitios donde se pasa de vídeo en vídeo desplazándose (TikTok y similares)**
 SecretVideo detecta qué vídeo se está reproduciendo aunque la dirección de la página no cambie, así que desplázate hasta el que te guste y pulsa el botón de descarga.
 
 **Sitios de streaming como CHZZK y Twitch**
-Las repeticiones (VOD) y los clips se pueden guardar. **Las emisiones en directo no se pueden guardar**, y el botón de descarga no aparece con ellas.
+Reproduce una repetición (VOD) o un clip y aparecerá el botón de descarga para guardarlo al momento.
 
 **Enlaces antiguos de Naver TV y clips de Naver**
 Los vídeos de Naver TV se han trasladado a los clips de Naver, pero si abres una dirección antigua de Naver TV o un enlace copiado de la búsqueda de Naver, puedes guardar el vídeo directamente desde el visor de clips. Al desplazarte al siguiente vídeo, se guarda el que estás viendo en ese momento.
@@ -105,7 +112,8 @@ Los vídeos de Naver TV se han trasladado a los clips de Naver, pero si abres un
 Pon un vídeo a **pantalla completa** y SecretVideo se convierte automáticamente en una pequeña ventana PIP siempre visible.
 - **Arrastra** la ventana para moverla.
 - Agarra un **borde** para cambiar el tamaño.
-- Menú del **botón derecho**: Volver a la ventana normal / Siempre visible sí o no / Salir.
+- Menú del **botón derecho**: Volver a la ventana normal / Cambiar a pantalla completa / Siempre visible sí o no / Salir.
+- **Cambiar a pantalla completa** ocupa todo el monitor. Pulsa `ESC` para volver a la ventana original.
 - Cuando el sitio sale de pantalla completa, la ventana vuelve a su tamaño y posición anteriores.
 - La posición y el tamaño de la ventana PIP se recuerdan para la próxima vez.
 - Si no quieres esto, desactiva Menú → **Activar PIP al entrar en pantalla completa**. La pantalla completa usará entonces todo el monitor, como un navegador normal.
@@ -130,12 +138,16 @@ El bloqueo de anuncios (uBlock Origin Lite) viene activado. Si un sitio concreto
 - Si descargas varios vídeos, se descargan hasta 3 a la vez y los demás esperan su turno.
 - Cerrar la ventana o pulsar `ESC` solo la oculta; las descargas continúan.
 - Al pulsar el botón de descarga en un vídeo ya descargado o en descarga, se abre esta ventana y muestra su estado.
+- Si cierras SecretVideo antes de que termine todo, te indica cuántas descargas quedan y pregunta si quieres salir.
 
 **Descargar el mismo vídeo dos veces**
 Si ya existe un archivo con el mismo nombre, no se sobrescribe; se añade un número como `(1)`, `(2)`.
 
 **Editar la pantalla de inicio**
 Usa **Edit** en la pantalla de inicio para añadir o quitar sitios, y **Reset** para restaurar la lista predeterminada. Dejar solo los sitios que realmente usas hace que empezar sea más rápido.
+
+**Continuar desde la página de la última vez**
+Pon Menú → **Configuración → General → Continuar en la última página al iniciar** en **Activado** y la próxima vez SecretVideo abrirá la última página que estabas viendo en lugar de la pantalla de inicio. Al volver a **Desactivado** también se borra la dirección recordada.
 
 **Cambiar los atajos**
 En Menú → **Configuración → Atajos**, cambia **Captura de pantalla** (predeterminado `Ctrl+P`) e **Iniciar/detener grabación** (predeterminado `Ctrl+R`). Haz clic en un campo y aparecerá «Pulse una tecla…»; pulsa la tecla que quieras y se asigna al momento.
@@ -157,17 +169,18 @@ Todo se cambia en una sola ventana desde Menú (☰) → **Configuración** (Gen
 | Elemento | Qué ajusta | Predeterminado |
 |---|---|---|
 | Configuración de carpeta / Abrir carpeta | Dónde se guardan los archivos | Carpeta Descargas |
-| Configuración de formato | Original / MP4 / MP3 | Original |
+| Configuración de formato | Original / MP4 / MP3 / SRT (solo subtítulos) | Original |
 | Velocidad de descarga | Estable / Normal / Rápida | Normal |
 | Calidad de descarga | 720p / 1080p / Mejor calidad | 1080p |
 | Lista de descargas | Mostrar u ocultar la ventana de la lista | Se abre sola al empezar una descarga |
+| Continuar en la última página al iniciar | Activado / Desactivado | Desactivado |
 | Activar PIP al entrar en pantalla completa | Convertir la pantalla completa en ventana PIP | Activado |
 | Extensiones | Bloqueo de anuncios sí o no | Activado |
 | Aceleración por hardware | Activado / Desactivado (se aplica al reiniciar) | Activado |
 | Atajo — Captura de pantalla | Guardar la página completa como imagen | `Ctrl+P` |
 | Atajo — Iniciar/detener grabación | Grabación de pantalla | `Ctrl+R` |
 
-El idioma de la interfaz sigue el formato regional de Windows (coreano, inglés, japonés, chino, ruso, italiano, francés o español; cualquier otro → inglés).
+El idioma de la interfaz sigue el formato regional de Windows (coreano, inglés, japonés, chino, ruso, italiano, francés o español).
 
 ## Requisitos
 

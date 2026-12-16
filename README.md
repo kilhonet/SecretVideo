@@ -16,7 +16,7 @@ English · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日�
 
 SecretVideo is a browser-style player built for video sites. Pick a site from the home screen and it opens right away; when you switch a video to full screen, it turns into a small **PIP window** so you can keep watching while you do something else.
 
-When the video you are watching can be saved, a **Download button** appears next to the address bar. One click saves it in the format and quality you chose — original, MP4 or MP3. Sites that need a login work too: sign in once inside SecretVideo and your session is kept.
+When the video you are watching can be saved, a **Download button** appears next to the address bar. One click saves it in the format and quality you chose — original, MP4 or MP3 — or saves just the subtitles as SRT. Sites that need a login work too: sign in once inside SecretVideo and your session is kept.
 
 Ad blocking is on by default, `Ctrl+P` saves the whole page you are looking at as an image, and `Ctrl+R` records what you are watching, with sound, as a video.
 
@@ -24,8 +24,9 @@ Ad blocking is on by default, `Ctrl+P` saves the whole page you are looking at a
 
 - **Site home screen** — YouTube, Netflix, TVING, Wavve, Coupang Play, Disney+, Watcha, Laftel, Prime Video, Apple TV+, CHZZK, TikTok and more in one place. Add or edit the list as you like.
 - **Full screen → PIP automatically** — switching a video to full screen turns it into a small always-on-top window. Drag it anywhere, resize it from the edges.
-- **Download button that appears only when it can work** — it slides in once a savable video is ready. It does not appear for ads or live streams.
-- **Format and quality of your choice** — Original / MP4 / MP3, 720p / 1080p / Best quality. MP3 files get the video thumbnail as album art.
+- **Download button that appears only when it can work** — it slides in once a savable video is ready.
+- **Format and quality of your choice** — Original / MP4 / MP3 / SRT (subtitles only), 720p / 1080p / Best quality. MP3 files get the video thumbnail as album art.
+- **Subtitles saved along** — when the page loads a subtitle file, it is saved with the same name as the video.
 - **Download list window** — thumbnails and progress at a glance. Up to 3 downloads run together, with a Windows notification when each one finishes.
 - **Wide site support** — a widely used download engine (yt-dlp) is built in, so videos can be saved from a great many video sites, and on other sites the video that is playing can be saved too.
 - **Stay signed in** — log in to a site inside SecretVideo and member-only videos can be watched and saved as well.
@@ -75,7 +76,13 @@ The address bar sits inside the title bar at the very top, leaving more room for
 ### How to…
 
 **Save a YouTube video as MP3**
-Menu → **Format Settings → MP3**, then click the Download button on the video page. Only the audio is downloaded and converted to MP3, with the video thumbnail added as album art so the cover shows in File Explorer and phone music apps. The quality setting has no effect on MP3.
+Menu → **Format Settings → MP3**, then click the Download button on the video page. Only the audio is downloaded and converted to MP3, with the video thumbnail added as album art so the cover shows in File Explorer and phone music apps.
+
+**Saving the subtitles too**
+Play the video with **subtitles turned on** in the player, then click the Download button. The subtitle file the page loaded (SMI, SRT, VTT, ASS or SSA) is saved with the same name as the video, such as `Title.mp4` and `Title.srt`, so the subtitles appear when you open it in a video player.
+
+**Saving only the subtitles, without the video**
+Choose Menu → **Format Settings → SRT** and click the Download button: only the subtitles are saved, as an SRT file. When there are several subtitle languages, as on YouTube, SecretVideo picks its own display language first, then the original language of the video; if no subtitles were uploaded, it takes the automatic ones in the original language. To save videos again, change the format back.
 
 **Get a file that plays on a TV or other devices**
 Choose **Format Settings → MP4**. For the same resolution SecretVideo prefers the widely compatible H.264 format, so the file is less likely to refuse to play in a basic player or on a TV. **Original** saves what the site provides as is (merged into MP4 when needed).
@@ -90,13 +97,13 @@ Choose **Download Speed → Stable**. It downloads one part at a time, so downlo
 Sign in to the site inside SecretVideo as you normally would. The login is kept, so from then on member videos play directly, and the Download button appears whenever a video can be saved.
 
 **Download a whole playlist**
-On a YouTube playlist page, click the Download button to download the whole list one after another. Auto-generated **Mix / Radio** lists are the exception: only the video you are watching is downloaded.
+On a YouTube playlist page, click the Download button to download the whole list one after another.
 
 **Sites where you scroll from video to video (TikTok and similar)**
 SecretVideo notices which video is playing even when the page address does not change, so just scroll to the one you like and click the Download button.
 
 **Streaming sites such as CHZZK and Twitch**
-VODs and clips can be saved. **Live streams cannot be saved**, and the Download button does not appear for them.
+Play a VOD or clip and the Download button appears, so you can save it right away.
 
 **Old Naver TV links and Naver clips**
 Naver TV videos have moved to Naver clips, but if you open an old Naver TV address or a link copied from Naver search, you can still save the video right from the clip viewer. When you scroll to the next video, the one you are currently watching is the one that gets saved.
@@ -105,7 +112,8 @@ Naver TV videos have moved to Naver clips, but if you open an old Naver TV addre
 Switch a video to **full screen** and SecretVideo automatically turns into a small always-on-top PIP window.
 - **Drag** the window to move it.
 - Grab an **edge** to resize it.
-- **Right-click** menu: Back to normal window / Always on top on or off / Exit.
+- **Right-click** menu: Back to normal window / Switch to fullscreen / Always on top on or off / Exit.
+- **Switch to fullscreen** fills the whole monitor. Press `ESC` to return to the original window.
 - When the site leaves full screen, the window returns to its previous size and position.
 - The PIP window's position and size are remembered for next time.
 - If you do not want this, turn off Menu → **Enable PIP when entering fullscreen**. Full screen then uses the whole monitor like a normal browser.
@@ -130,12 +138,16 @@ Open it any time from Menu → **Download List**. Each row shows a thumbnail, ti
 - When you download several videos, up to 3 run together and the rest wait their turn.
 - Closing the window or pressing `ESC` only hides it; downloads continue.
 - Clicking the Download button on a video that is already downloaded or downloading opens this window and shows its status.
+- If you close SecretVideo before everything has finished, it tells you how many are left and asks whether to exit.
 
 **Downloading the same video twice**
 If a file with the same name exists, it is not overwritten; a number such as `(1)`, `(2)` is added.
 
 **Editing the site home screen**
 Use **Edit** on the home screen to add or remove sites, and **Reset** to restore the default list. Keeping only the sites you actually use makes starting faster.
+
+**Picking up from the page you were on last time**
+Set Menu → **Settings → General → Continue from last page on startup** to **On**, and next time SecretVideo opens the last page you were on instead of the site start page. Setting it back to **Off** also erases the remembered address.
 
 **Changing the shortcuts**
 Under Menu → **Settings → Shortcuts**, change **Screen capture** (default `Ctrl+P`) and **Start/stop recording** (default `Ctrl+R`). Click a field and it shows "Press a key…"; press the key you want and it is set right away.
@@ -157,17 +169,18 @@ Change everything in one window from Menu (☰) → **Settings** (General, Exten
 | Item | What it sets | Default |
 |---|---|---|
 | Folder Settings / Open Folder | Where files are saved | Downloads folder |
-| Format Settings | Original / MP4 / MP3 | Original |
+| Format Settings | Original / MP4 / MP3 / SRT (subtitles only) | Original |
 | Download Speed | Stable / Normal / Fast | Normal |
 | Download Quality | 720p / 1080p / Best quality | 1080p |
 | Download List | Show or hide the list window | Opens automatically when a download starts |
+| Continue from last page on startup | On / Off | Off |
 | Enable PIP when entering fullscreen | Turn full screen into a PIP window | On |
 | Extensions | Ad blocking on or off | On |
 | Hardware acceleration | On / Off (applies after restart) | On |
 | Shortcut — Screen capture | Save the whole page as an image | `Ctrl+P` |
 | Shortcut — Start/stop recording | Screen recording | `Ctrl+R` |
 
-The UI language follows the Windows regional format (Korean, English, Japanese, Chinese, Russian, Italian, French or Spanish; everything else → English).
+The UI language follows the Windows regional format (Korean, English, Japanese, Chinese, Russian, Italian, French or Spanish).
 
 ## Requirements
 

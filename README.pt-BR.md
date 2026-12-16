@@ -16,7 +16,7 @@
 
 O SecretVideo é um player em estilo de navegador feito para sites de vídeo. Escolha um site na tela inicial e ele abre na hora; ao colocar um vídeo em tela cheia, ele vira uma pequena **janela PIP** para você continuar assistindo enquanto faz outra coisa.
 
-Quando o vídeo que você está assistindo pode ser salvo, um **botão de download** aparece ao lado da barra de endereços. Um clique salva no formato e na qualidade que você escolheu — original, MP4 ou MP3. Sites que exigem login também funcionam: entre uma vez dentro do SecretVideo e a sessão é mantida.
+Quando o vídeo que você está assistindo pode ser salvo, um **botão de download** aparece ao lado da barra de endereços. Um clique salva no formato e na qualidade que você escolheu — original, MP4 ou MP3 — ou salva só as legendas em SRT. Sites que exigem login também funcionam: entre uma vez dentro do SecretVideo e a sessão é mantida.
 
 O bloqueio de anúncios vem ligado, `Ctrl+P` salva a página inteira que você está vendo como imagem e `Ctrl+R` grava o que você está assistindo, com som, como vídeo.
 
@@ -24,8 +24,9 @@ O bloqueio de anúncios vem ligado, `Ctrl+P` salva a página inteira que você e
 
 - **Tela inicial de sites** — YouTube, Netflix, TVING, Wavve, Coupang Play, Disney+, Watcha, Laftel, Prime Video, Apple TV+, CHZZK, TikTok e outros em um só lugar. Adicione ou edite a lista como quiser.
 - **Tela cheia → PIP automaticamente** — colocar um vídeo em tela cheia o transforma em uma pequena janela sempre no topo. Arraste para onde quiser e redimensione pelas bordas.
-- **Botão de download que aparece só quando funciona** — ele desliza para a tela quando há um vídeo pronto para salvar. Não aparece em anúncios nem em transmissões ao vivo.
-- **Formato e qualidade à sua escolha** — Original / MP4 / MP3, 720p / 1080p / Melhor qualidade. Os MP3 recebem a miniatura do vídeo como capa do álbum.
+- **Botão de download que aparece só quando funciona** — ele desliza para a tela quando há um vídeo pronto para salvar.
+- **Formato e qualidade à sua escolha** — Original / MP4 / MP3 / SRT (só legendas), 720p / 1080p / Melhor qualidade. Os MP3 recebem a miniatura do vídeo como capa do álbum.
+- **Legendas salvas junto** — quando a página carrega um arquivo de legendas, ele é salvo com o mesmo nome do vídeo.
 - **Janela de lista de downloads** — miniaturas e progresso em um relance. Até 3 downloads rodam juntos, com notificação do Windows ao concluir cada um.
 - **Amplo suporte a sites** — traz embutido um mecanismo de download muito usado (yt-dlp), então dá para salvar vídeos de muitíssimos sites de vídeo, e em outros sites também dá para salvar o vídeo que está tocando.
 - **Continue logado** — faça login em um site dentro do SecretVideo e vídeos exclusivos para membros também podem ser assistidos e salvos.
@@ -75,7 +76,13 @@ A barra de endereços fica dentro da barra de título, no topo da janela, deixan
 ### Como…
 
 **Salvar um vídeo do YouTube como MP3**
-Menu → **Configurações de formato → MP3** e clique no botão de download na página do vídeo. Só o áudio é baixado e convertido para MP3, com a miniatura do vídeo como capa do álbum, para que a capa apareça no Explorador de Arquivos e nos apps de música do celular. A configuração de qualidade não afeta o MP3.
+Menu → **Configurações de formato → MP3** e clique no botão de download na página do vídeo. Só o áudio é baixado e convertido para MP3, com a miniatura do vídeo como capa do álbum, para que a capa apareça no Explorador de Arquivos e nos apps de música do celular.
+
+**Salvar também as legendas**
+Reproduza o vídeo com as **legendas ativadas** no player e clique no botão de download. O arquivo de legendas que a página carregou (SMI, SRT, VTT, ASS ou SSA) é salvo com o mesmo nome do vídeo, como `Título.mp4` e `Título.srt`, e as legendas aparecem quando você o abre em um player de vídeo.
+
+**Salvar só as legendas, sem o vídeo**
+Escolha Menu → **Configurações de formato → SRT** e clique no botão de download: só as legendas são salvas, em um arquivo SRT. Quando há legendas em vários idiomas, como no YouTube, o SecretVideo escolhe primeiro o idioma da própria interface e depois o idioma original do vídeo; se nenhuma legenda foi enviada, ele pega as automáticas no idioma original. Para voltar a salvar vídeos, retorne ao formato anterior.
 
 **Obter um arquivo que toque na TV ou em outros dispositivos**
 Escolha **Configurações de formato → MP4**. Na mesma resolução, o SecretVideo prefere o formato H.264, amplamente compatível, então é menos provável que o arquivo não abra em um player básico ou na TV. **Original** salva o que o site fornece como está (unido em MP4 quando necessário).
@@ -90,13 +97,13 @@ Escolha **Velocidade do download → Estável**. Ele baixa uma parte por vez, en
 Faça login no site dentro do SecretVideo como faria normalmente. O login é mantido, então a partir daí os vídeos de membros tocam direto, e o botão de download aparece sempre que um vídeo puder ser salvo.
 
 **Baixar uma playlist inteira**
-Em uma página de playlist do YouTube, clique no botão de download para baixar a lista inteira, um vídeo após o outro. As listas **Mix / Rádio** geradas automaticamente são a exceção: só o vídeo que você está assistindo é baixado.
+Em uma página de playlist do YouTube, clique no botão de download para baixar a lista inteira, um vídeo após o outro.
 
 **Sites em que você rola de vídeo em vídeo (TikTok e similares)**
 O SecretVideo percebe qual vídeo está tocando mesmo quando o endereço da página não muda, então basta rolar até o que você gosta e clicar no botão de download.
 
 **Sites de streaming como CHZZK e Twitch**
-VODs e clipes podem ser salvos. **Transmissões ao vivo não podem ser salvas**, e o botão de download não aparece nelas.
+Reproduza um VOD ou clipe e o botão de download aparece para você salvar na hora.
 
 **Links antigos do Naver TV e clipes do Naver**
 Os vídeos do Naver TV foram transferidos para os clipes do Naver, mas, se você abrir um endereço antigo do Naver TV ou um link copiado da busca do Naver, ainda pode salvar o vídeo direto no visualizador de clipes. Ao rolar para o próximo vídeo, é salvo o que você está assistindo no momento.
@@ -105,7 +112,8 @@ Os vídeos do Naver TV foram transferidos para os clipes do Naver, mas, se você
 Coloque um vídeo em **tela cheia** e o SecretVideo vira automaticamente uma pequena janela PIP sempre no topo.
 - **Arraste** a janela para movê-la.
 - Segure uma **borda** para redimensionar.
-- Menu do **botão direito**: Voltar à janela normal / Sempre no topo ligado ou desligado / Sair.
+- Menu do **botão direito**: Voltar à janela normal / Mudar para tela cheia / Sempre no topo ligado ou desligado / Sair.
+- **Mudar para tela cheia** ocupa o monitor inteiro. Pressione `ESC` para voltar à janela original.
 - Quando o site sai da tela cheia, a janela volta ao tamanho e à posição anteriores.
 - A posição e o tamanho da janela PIP são lembrados para a próxima vez.
 - Se não quiser isso, desligue Menu → **Ativar PIP ao entrar em tela cheia**. A tela cheia então usa o monitor inteiro, como em um navegador comum.
@@ -130,12 +138,16 @@ Abra a qualquer momento em Menu → **Lista de downloads**. Cada linha mostra mi
 - Ao baixar vários vídeos, até 3 rodam juntos e os demais esperam a vez.
 - Fechar a janela ou pressionar `ESC` apenas a oculta; os downloads continuam.
 - Clicar no botão de download de um vídeo já baixado ou em download abre esta janela e mostra o status dele.
+- Se você fechar o SecretVideo antes de tudo terminar, ele informa quantos downloads faltam e pergunta se deseja sair.
 
 **Baixar o mesmo vídeo duas vezes**
 Se já existir um arquivo com o mesmo nome, ele não é sobrescrito; um número como `(1)`, `(2)` é adicionado.
 
 **Editar a tela inicial de sites**
 Use **Edit** na tela inicial para adicionar ou remover sites, e **Reset** para restaurar a lista padrão. Manter só os sites que você realmente usa deixa o início mais rápido.
+
+**Continuar da página em que você parou**
+Coloque Menu → **Configurações → Geral → Continuar da última página ao iniciar** em **Ligado** e, na próxima vez, o SecretVideo abre a última página em que você estava em vez da tela inicial de sites. Voltar para **Desligado** também apaga o endereço lembrado.
 
 **Trocar os atalhos**
 Em Menu → **Configurações → Atalhos**, troque **Captura de tela** (padrão `Ctrl+P`) e **Iniciar/parar gravação** (padrão `Ctrl+R`). Clique em um campo e aparece "Pressione uma tecla…"; pressione a tecla desejada e ela é definida na hora.
@@ -157,17 +169,18 @@ Tudo é alterado em uma única janela em Menu (☰) → **Configurações** (Ger
 | Item | O que define | Padrão |
 |---|---|---|
 | Configurações de pasta / Abrir pasta | Onde os arquivos são salvos | Pasta Downloads |
-| Configurações de formato | Original / MP4 / MP3 | Original |
+| Configurações de formato | Original / MP4 / MP3 / SRT (só legendas) | Original |
 | Velocidade do download | Estável / Normal / Rápido | Normal |
 | Qualidade do download | 720p / 1080p / Melhor qualidade | 1080p |
 | Lista de downloads | Mostrar ou ocultar a janela da lista | Abre sozinha ao iniciar um download |
+| Continuar da última página ao iniciar | Ligado / Desligado | Desligado |
 | Ativar PIP ao entrar em tela cheia | Transformar a tela cheia em janela PIP | Ligado |
 | Extensões | Bloqueio de anúncios ligado ou desligado | Ligado |
 | Aceleração de hardware | Ligado / Desligado (vale após reiniciar) | Ligado |
 | Atalho — Captura de tela | Salvar a página inteira como imagem | `Ctrl+P` |
 | Atalho — Iniciar/parar gravação | Gravação de tela | `Ctrl+R` |
 
-O idioma da interface segue o formato regional do Windows (coreano, inglês, japonês, chinês, russo, italiano, francês ou espanhol; qualquer outro → inglês).
+O idioma da interface segue o formato regional do Windows (coreano, inglês, japonês, chinês, russo, italiano, francês ou espanhol).
 
 ## Requisitos
 
