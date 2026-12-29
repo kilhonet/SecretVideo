@@ -44,6 +44,8 @@ SecretVideo 是一款为视频网站打造的浏览器式播放器。在首页�
 | 安装版 | [下载](https://down.kilho.net/secretvideo?lang=zh) |
 | 便携版 (ZIP) | [下载](https://down.kilho.net/secretvideo?lang=zh&nosetup) |
 
+在手机上请使用 [Android 版 SecretVideo](https://github.com/kilhonet/SecretVideo-Mobile/blob/main/README.zh-CN.md)，可为网页视频加载自己的字幕文件，还能以小窗口播放，边看边用其他应用。
+
 SecretVideo 可作为便携应用使用：解压到任意位置，运行 `SecretVideo.exe` 即可。安装版在安装时可以选择是否创建桌面快捷方式。
 
 **首次启动时**会自动下载保存视频所需的组件（下载引擎、转换工具、广告拦截器）。请等待进度窗口完成。此过程只进行一次，之后仅在组件有更新时才会重新下载。
@@ -204,6 +206,7 @@ SecretVideo 是**免费软件（Freeware）**。
 ## 链接
 
 - 网站：<https://kilho.net/secretvideo>
+- 手机版 SecretVideo (Android)：<https://github.com/kilhonet/SecretVideo-Mobile>
 - 论坛：<https://kilho.top/forum/qna>
 - X (Twitter)：<https://www.twitter.com/kilhonet>
 

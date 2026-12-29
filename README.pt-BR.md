@@ -44,6 +44,8 @@ O bloqueio de anúncios vem ligado, `Ctrl+P` salva a página inteira que você e
 | Instalador | [Baixar](https://down.kilho.net/secretvideo?lang=pt) |
 | Portátil (ZIP) | [Baixar](https://down.kilho.net/secretvideo?lang=pt&nosetup) |
 
+No celular, use o [SecretVideo para Android](https://github.com/kilhonet/SecretVideo-Mobile/blob/main/README.pt-BR.md). Ele adiciona seus próprios arquivos de legenda aos vídeos da web e os reproduz em uma janela pequena enquanto você usa outros aplicativos.
+
 O SecretVideo pode ser usado como aplicativo portátil: descompacte em qualquer lugar e execute `SecretVideo.exe`. O instalador deixa você escolher se cria um atalho na área de trabalho.
 
 **Na primeira execução** ele baixa os componentes necessários para salvar vídeos (mecanismo de download, conversor, bloqueador de anúncios). Aguarde a janela de progresso terminar. Isso acontece uma única vez; depois, só baixa de novo quando um componente mudou.
@@ -204,6 +206,7 @@ Você pode usá-lo em qualquer lugar — em casa, no escritório, em escolas e e
 ## Links
 
 - Site: <https://kilho.net/secretvideo>
+- SecretVideo para celular (Android): <https://github.com/kilhonet/SecretVideo-Mobile>
 - Fórum: <https://kilho.top/forum/qna>
 - X (Twitter): <https://www.twitter.com/kilhonet>
 

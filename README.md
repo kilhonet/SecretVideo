@@ -44,6 +44,8 @@ Ad blocking is on by default, `Ctrl+P` saves the whole page you are looking at a
 | Installer | [Download](https://down.kilho.net/secretvideo?lang=en) |
 | Portable (ZIP) | [Download](https://down.kilho.net/secretvideo?lang=en&nosetup) |
 
+On your phone, use [SecretVideo for Android](https://github.com/kilhonet/SecretVideo-Mobile). It adds your own subtitle files to web videos and keeps them playing in a small window while you use other apps.
+
 SecretVideo can be used as a portable app: unzip anywhere and run `SecretVideo.exe`. The installer lets you choose whether to create a desktop shortcut.
 
 **On first launch** it downloads the components needed for saving videos (download engine, converter, ad blocker). Wait for the progress window to finish. This happens once; afterwards it only downloads again when a component has changed.
@@ -204,6 +206,7 @@ You may use it anywhere — at home, at the office, in schools and government of
 ## Links
 
 - Website: <https://kilho.net/secretvideo>
+- SecretVideo for mobile (Android): <https://github.com/kilhonet/SecretVideo-Mobile>
 - Forum: <https://kilho.top/forum/qna>
 - X (Twitter): <https://www.twitter.com/kilhonet>
 

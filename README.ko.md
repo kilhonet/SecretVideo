@@ -42,6 +42,8 @@
 | 설치판 | [다운로드](https://down.kilho.net/secretvideo?lang=ko) |
 | 포터블 (ZIP) | [다운로드](https://down.kilho.net/secretvideo?lang=ko&nosetup) |
 
+휴대폰에서는 [Android용 시크릿비디오](https://github.com/kilhonet/SecretVideo-Mobile/blob/main/README.ko.md)를 씁니다. 웹 영상에 내 자막 파일을 입히고, 작은 창으로 띄워 다른 앱을 쓰면서 봅니다.
+
 포터블로도 사용할 수 있습니다. ZIP을 원하는 위치에 풀고 `SecretVideo.exe`를 실행하면 됩니다. 설치판은 설치할 때 바탕 화면 바로 가기를 만들지 고를 수 있습니다.
 
 **처음 실행할 때** 동영상 저장에 필요한 구성 요소(다운로드 엔진, 변환 도구, 광고 차단기)를 자동으로 내려받습니다. 진행창이 끝날 때까지 잠시 기다려 주세요. 이 과정은 한 번만 하며, 이후에는 구성 요소가 바뀐 경우에만 다시 받습니다.
@@ -202,6 +204,7 @@
 ## 링크
 
 - 웹사이트: <https://kilho.net/secretvideo>
+- 모바일 시크릿비디오 (Android): <https://github.com/kilhonet/SecretVideo-Mobile>
 - 포럼: <https://kilho.top/forum/qna>
 - X (트위터): <https://www.twitter.com/kilhonet>
 

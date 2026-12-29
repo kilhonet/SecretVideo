@@ -44,6 +44,8 @@ SecretVideo は動画サイトのために作られたブラウザー型プレ�
 | インストーラー | [ダウンロード](https://down.kilho.net/secretvideo?lang=ja) |
 | ポータブル (ZIP) | [ダウンロード](https://down.kilho.net/secretvideo?lang=ja&nosetup) |
 
+スマートフォンでは [Android 版 SecretVideo](https://github.com/kilhonet/SecretVideo-Mobile/blob/main/README.ja.md) を使います。ウェブ動画に手持ちの字幕ファイルを重ね、小さなウィンドウで再生しながらほかのアプリを使えます。
+
 SecretVideo はポータブルアプリとしても使えます。ZIP を任意の場所に解凍し、`SecretVideo.exe` を実行してください。インストーラー版では、インストール時にデスクトップのショートカットを作るかどうかを選べます。
 
 **初回起動時**に、動画の保存に必要なコンポーネント（ダウンロードエンジン、変換ツール、広告ブロッカー）を自動でダウンロードします。進行状況ウィンドウが終わるまでお待ちください。これは一度だけで、以降はコンポーネントが変わったときにだけ再ダウンロードします。
@@ -204,6 +206,7 @@ SecretVideo は**フリーウェア**です。
 ## リンク
 
 - ウェブサイト: <https://kilho.net/secretvideo>
+- モバイル版 SecretVideo (Android): <https://github.com/kilhonet/SecretVideo-Mobile>
 - フォーラム: <https://kilho.top/forum/qna>
 - X (Twitter): <https://www.twitter.com/kilhonet>
 

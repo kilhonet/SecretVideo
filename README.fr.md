@@ -44,6 +44,8 @@ Le blocage des publicités est activé par défaut, `Ctrl+P` enregistre la page 
 | Installateur | [Télécharger](https://down.kilho.net/secretvideo?lang=fr) |
 | Portable (ZIP) | [Télécharger](https://down.kilho.net/secretvideo?lang=fr&nosetup) |
 
+Sur téléphone, utilisez [SecretVideo pour Android](https://github.com/kilhonet/SecretVideo-Mobile/blob/main/README.fr.md). Il ajoute vos propres fichiers de sous-titres aux vidéos web et les lit dans une petite fenêtre pendant que vous utilisez d'autres applications.
+
 SecretVideo peut s'utiliser en version portable : décompressez le ZIP où vous voulez et lancez `SecretVideo.exe`. Le programme d'installation vous laisse choisir de créer ou non un raccourci sur le bureau.
 
 **Au premier lancement**, il télécharge les composants nécessaires à l'enregistrement des vidéos (moteur de téléchargement, convertisseur, bloqueur de publicités). Attendez la fin de la fenêtre de progression. Cela ne se produit qu'une fois ; ensuite, il ne retélécharge que si un composant a changé.
@@ -204,6 +206,7 @@ Vous pouvez l'utiliser partout — à la maison, au bureau, dans les écoles et 
 ## Liens
 
 - Site web : <https://kilho.net/secretvideo>
+- SecretVideo pour mobile (Android) : <https://github.com/kilhonet/SecretVideo-Mobile>
 - Forum : <https://kilho.top/forum/qna>
 - X (Twitter) : <https://www.twitter.com/kilhonet>
 
